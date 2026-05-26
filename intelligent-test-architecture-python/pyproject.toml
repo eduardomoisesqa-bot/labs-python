@@ -1,0 +1,31 @@
+[project]
+name = "ita-web-automation"
+version = "0.1.0"
+description = "Web automation layer for Intelligent Test Architecture using Python, Pytest and Playwright."
+authors = [
+    { name = "Eduardo Moises" }
+]
+requires-python = ">=3.12"
+
+dependencies = [
+    "pytest",
+    "playwright",
+    "pytest-playwright",
+    "python-dotenv",
+    "faker",
+    "pydantic",
+    "allure-pytest"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
+markers = [
+    "web: testes de automação web",
+    "smoke: testes críticos de smoke",
+    "regression: testes de regressão",
+    "httpx"
+]

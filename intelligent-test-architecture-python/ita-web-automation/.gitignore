@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+
+# Pytest
+.pytest_cache/
+
+# Reports
+reports/
+allure-results/
+allure-report/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# MacOS
+.DS_Store
